@@ -2,5 +2,6 @@
 
 ```bash
 $ docker-compose build
-$ docker push nashvillest/nashvillest-hubot:latest
+$ docker tag nashvillesthubot_hubot nashvillest/nashvillest-hubot
+$ docker push nashvillest/nashvillest-hubot
 ```
